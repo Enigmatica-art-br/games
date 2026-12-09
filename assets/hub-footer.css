@@ -17,3 +17,6 @@
 @media(max-width:640px){.site-header .brand span{display:inline}}
 
 .site-header .lang button{font-family:'Hanken',system-ui,sans-serif}
+
+/* Shared footer typography follows the sans-serif navigation. */
+.enigmatica-footer{font-family:Hanken,system-ui,sans-serif}.enigmatica-footer .footer-links h2{font:600 14px/1.4 Hanken,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}.enigmatica-footer .footer-links a{font:400 13px/1.5 Hanken,system-ui,sans-serif}.enigmatica-footer .footer-bottom{font:400 11px/1.7 Hanken,system-ui,sans-serif;letter-spacing:.04em}@media(max-width:640px){.enigmatica-footer .footer-links h2,.enigmatica-footer .footer-links a{font-size:12px}.enigmatica-footer .footer-bottom{font-size:10px}}
