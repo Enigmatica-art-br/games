@@ -27,6 +27,7 @@
       var img = btn.querySelector('img');
       lbImg.src = btn.getAttribute('data-full');
       lbImg.alt = img.alt;
+      lbImg.dataset.i18nAttr = img.dataset.i18nAttr;
       if (lb.showModal) lb.showModal(); else lb.setAttribute('open', '');
     });
   });
